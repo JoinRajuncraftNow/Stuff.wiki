@@ -6,7 +6,7 @@ Nothing here yet!
 
 ##C++
 
-[Text Adventure Wiki](https://github.com/)
+[Text Adventure Wiki](https://github.com/JoinRajuncraftNow/Stuff/wiki/Text-Adventure)
 
 ##Batch
 
