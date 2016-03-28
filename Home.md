@@ -2,7 +2,7 @@
 
 ##D
 
-Nothing here yet!
+[D Version](https://github.com/JoinRajuncraftNow/Stuff/wiki/D-Version)
 
 ##C++
 
