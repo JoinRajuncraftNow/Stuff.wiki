@@ -23,8 +23,22 @@ You may either travel up or down with Stairways.
 
 ##Combat
 
-WIP
+Once you enter a tile with a monster, you enter combat. You cannot run, and must fight until either you or your enemy is slain.
+
+To fight, you can either use a Big Slash, Quick Slash, Dodge, or Medkit. 
+
+Big Slash deals more damage, but has a higher chance of missing.
+
+Quick Slash deals less damage, but has a lower chance of missing.
+
+Dodge has a chance of blocking all damage.
+
+Medkit uses a medkit from your inventory, and restores your health to 1000.
+
+When you kill an enemy, you either loot armor or a medkit off of them. Armor increases your defense by one. 
+
+You block the amount of damage on every attack equal to your defense.
 
 ##Quests
 
-WIP
+The main quest is to defeat the boss at (99, 99, 0), although you can pick up side quests on the way.
