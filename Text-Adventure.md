@@ -42,3 +42,7 @@ You block the amount of damage on every attack equal to your defense.
 ##Quests
 
 The main quest is to defeat the boss at (99, 99, 0), although you can pick up side quests on the way.
+
+##AI
+
+The AI that I (Zach) Created is the file AIVersion.cpp, it plays fairly well, only dying when it can't survive. 
